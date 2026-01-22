@@ -1,0 +1,8 @@
+{
+  "name": "Jarvis Workspace v1",
+  "description": "A high-intelligence multi-project workspace powered by Gemini 3 Flash, featuring multimodal vision, voice, and reasoning capabilities.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
